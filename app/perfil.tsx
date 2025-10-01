@@ -83,8 +83,8 @@ export default function PerfilScreen() {
           <View style={styles.avatar}>
             <Text style={styles.avatarText}>DR</Text>
           </View>
-          <Text style={styles.userName}>Dispo Rodrigues</Text>
-          <Text style={styles.userEmail}>dispo.rodrigues@email.com</Text>
+          <Text style={styles.userName}>Grupo 5 </Text>
+          <Text style={styles.userEmail}>grupo5@email.com</Text>
           
           <TouchableOpacity style={styles.addPhoneButton}>
             <Text style={styles.addPhoneText}>+ Adicionar telefone de acesso</Text>
